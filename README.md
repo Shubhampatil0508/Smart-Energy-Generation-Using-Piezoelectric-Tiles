@@ -33,8 +33,4 @@ To study the conversion of mechanical energy into electrical energy and propose 
 - Low-power energy harvesting demonstrations
 - Public walkways and educational prototypes
 
-## Project Status
-Conceptual design and documentation. Hardware implementation and experimental testing have not yet been completed.
 
-## Note
-This repository documents a proposed project concept. The circuit, code and performance results are not presented as experimentally verified.

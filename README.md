@@ -34,3 +34,6 @@ To study the conversion of mechanical energy into electrical energy and propose 
 - Public walkways and educational prototypes
 
 
+## Conceptual Prototype
+
+![Piezoelectric Energy Generation Concept](conceptual_prototype.png)
